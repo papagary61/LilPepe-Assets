@@ -1,7 +1,7 @@
 # LilPepe ($LILPEPE)
 
 **Contract (Ethereum):** `0xDfA9EfA4A20bA5a4E1D8c8d4bE4cD93AdF460130`  
-**Total Supply:** <enter exact total from Etherscan>  
+**Total Supply:** 420,000,000,000,000 
 
 **Links**  
 - Website: https://shibatoot.com/  
