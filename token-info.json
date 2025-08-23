@@ -1,0 +1,12 @@
+{
+  "name": "LilPepe",
+  "symbol": "LILPEPE",
+  "address": "0xDfA9EfA4A20bA5a4E1D8c8d4bE4cD93AdF460130",
+  "chainId": 1,
+  "decimals": 18,
+  "totalSupply": "420000000000000000000000000000", 
+  "website": "https://shibatoot.com/",
+  "whitepaper": "https://static1.squarespace.com/static/689f92ddf61d0b65515b5a06/t/68a763996778f045a888820a/1755800473174/LilPepe_Whitepaper.pdf",
+  "logoURI": "https://raw.githubusercontent.com/papagary61/LilPepe-Assets/main/LILPEPE_logo200.png",
+  "description": "LilPepe ($LILPEPE) is a meme token launched fairly on Ethereum with a total supply of 420 trillion tokens. Designed with transparent tokenomics and a community-first model, LilPepe combines internet culture with decentralized finance principles to create a sustainable meme project for 2025 and beyond."
+}
